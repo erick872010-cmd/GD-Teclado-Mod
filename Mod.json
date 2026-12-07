@@ -1,0 +1,12 @@
+
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "ios": "2.2091"
+  },
+  "id": "teclado.salto",
+  "name": "Salto con teclado USB",
+  "version": "v1.0.0",
+  "developer": "Mi mod",
+  "description": "Permite saltar usando la barra espaciadora y la flecha arriba."
+}
