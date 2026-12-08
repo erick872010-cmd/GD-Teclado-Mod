@@ -7,6 +7,6 @@ set(CMAKE_CXX_STANDARD 20)
 
 find_package(Geode REQUIRED)
 
-add_geode_mod(teclado.salto
+add_geode_mod(${PROJECT_NAME}
     src/principal.cpp
 )
