@@ -14,7 +14,7 @@
       "type": "keybind",
       "name": "Saltar con teclado",
       "description": "Saltar con Espacio o Flecha arriba",
-      "default": ["Space", "Up", "W", "M"],
+      "default": ["Space", "Up", "W"],
       "category": "gameplay"
     }
   }
