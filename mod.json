@@ -1,21 +1,21 @@
 
 {
-  "geode": "6.1.0",
-  "gd": "2.2091"
-    "ios": "1.6.1"
-  },
-  "id": "teclado.salto",
-  "name": "Salto con teclado USB",
-  "version": "v1.0.0",
-  "developer": "Mi mod",
-  "description": "Permite saltar usando la barra espaciadora, la flecha arriba y la w.",
-  "settings": {
-    "salto-teclado": {
-      "type": "keybind",
-      "name": "Saltar con teclado",
-      "description": "Saltar con Espacio, Flecha arriba y w",
-      "default": ["Space", "Up", "W"],
-      "category": "gameplay"
+    "geode": "6.1.0",
+    "gd": {
+        "ios": "2.2091"
+    },
+    "id": "teclado.salto",
+    "name": "Salto con teclado USB",
+    "version": "v1.0.1",
+    "developer": "Mi mod",
+    "description": "Permite saltar usando la barra espaciadora, la flecha arriba y la tecla W.",
+    "settings": {
+        "salto-teclado": {
+            "type": "keybind",
+            "name": "Saltar con teclado",
+            "description": "Saltar con Espacio, Flecha arriba o W",
+            "default": ["Space", "Up", "W"],
+            "category": "gameplay"
+        }
     }
-  }
 }
